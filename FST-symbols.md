@@ -1,7 +1,11 @@
+A finite state transducer transforms symbols between a generated, or surface, form and an analysis.
 
-Within the root directory of the build directory, a single file `symbols.fst` uses `include` statements to draw together symbol definitions from five files in the accompanying `symbols` directory.  These define the complete set of symbols recognized by the FST.
+The vocabulary of symbols used in Kanónes is defined in the file `symbols.fst` located in the root directory of the build.  This file in turn uses `include` statements to draw together symbol definitions from five files in the adjacent `symbols` directory.  Together, these define the complete set of symbols recognized by the FST, so any transducer has access to the full symbol set by including `symbols.fst`.
 
-Within the `symbols` directory, symbols are organized as follows: 
+
+## Organization of definitions in the `symbols` directory
+
+Within the `symbols` directory, symbols are organized as follows:
 
 - `alphabet.fst`:  maps categories of letters onto ascii characters, including named letters that are recognized by some portions of the parsing logic for particular treatment.  This file *must* be included in the project-specific data set, and is automatically added here by the build process.
 - `markup.fst`:  special symbols for separating stem from inflectional component in the morphological database, and marking the begnning and ends of URN values in the data.
