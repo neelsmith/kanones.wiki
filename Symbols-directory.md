@@ -1,7 +1,7 @@
 
-The symbols recognized by the FST are defined by the files in the `symbols` directory.  
+Within the root directory of the build directory, a single file `symbols.fst` uses `include` statements to draw together symbol definitions from five files in the accompanying `symbols` directory.  These define the complete set of symbols recognized by the FST.
 
-They are not well enough organized to be used exclusively.
+Within the `symbols` directory, symbols are organized as follows: 
 
 - `alphabet.fst`:  maps categories of letters onto ascii characters, including named letters that are recognized by some portions of the parsing logic for particular treatment.  This file *must* be included in the project-specific data set, and is automatically added here by the build process.
 - `markup.fst`:  special symbols for separating stem from inflectional component in the morphological database, and marking the begnning and ends of URN values in the data.
