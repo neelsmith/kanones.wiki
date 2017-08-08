@@ -12,25 +12,19 @@ The data tables are accompanied by an explicit defined of the "alphabet" used to
 
 ## Datasets
 
-Parsers are built from two kinds of datasets:
+Data are read from tables of delimited-text data, and automatically converted to statements in the notation of the Stuttgart Finite State Transducer toolkit <http://www.cis.uni-muenchen.de/~schmid/tools/SFST/>.   Parsers are built from two kinds of datasets:
 
 1.  [morphological lexica](Stem-tables) ("stems")
 2.  [inflectional rules](Rules-tables)
 
-Data are read from tables of delimited-text data, and automatically converted to statements in the notation of the Stuttgart Finite State Transducer toolkit <http://www.cis.uni-muenchen.de/~schmid/tools/SFST/>  ("FST"),  Kanónes looks in the following directories:
-
 
 ## The orthographic system
 
-The single file `orthography/alphabet.fst` written in FST defines the set of characters used in the data tables.
+- defining a the [orthographic system](Orthographic-system) of a corpus
 
-## Parsing logic
+## The parsing logic of the FST
 
-The parsing logic is written in FST and is independent of the data sets.   It is organized as follows:
-
-- [symbols](Symbols-directory)
-- inflection
-- [acceptors](Acceptors)
+The [logic of the finite state transducer](FST-logic) is independent of the data sets, and written in the Stuttgart Finite State Transducer notation.
 
 ## The URN manager
 
