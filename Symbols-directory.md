@@ -1,0 +1,4 @@
+- markup.fst
+- morphsymbols.fst
+- phonology.fst
+- stemtypes.fst
