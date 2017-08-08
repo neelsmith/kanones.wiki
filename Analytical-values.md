@@ -1,6 +1,6 @@
 Kanónes recognizes eight distinct forms of analysis.  These correspond roughly to traditional notions of part of speech.
 
-The analytical categories and their identifying symbol in the [vocabulary of the FST](Symbols-directory) are:
+The analytical categories and their identifying symbol in the [vocabulary of the FST](FST-symbols) are:
 
 
 - noun <noun>
