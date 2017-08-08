@@ -24,6 +24,6 @@ The single file `orthography/alphabet.fst` written in FST defines the set of cha
 
 The parsing logic is written in FST and is independent of the data sets.   It is organized as follows:
 
-- symbols
+- [symbols](Symbols-directory)
 - inflection
 - acceptors
