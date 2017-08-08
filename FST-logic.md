@@ -14,4 +14,4 @@ The transducers that do this work are organized in the following directories:
 - [acceptors](Acceptors)
 
 
-The definition of the corpus-specific set of symbols used by the FST is described [here](Symbols-directory).
+The definition of the corpus-specific set of symbols used by the FST is described [here](FST-symbols).
